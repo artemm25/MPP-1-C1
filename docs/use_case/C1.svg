@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1150" height="476" viewBox="0 0 1150 476" role="img" aria-labelledby="name description">
+  <title id="name">C1. Обработка пакета показаний температуры</title>
+  <desc id="description">Оператор передаёт пакет. Обработка пакета включает обработку каждой записи и вывод итога. При ошибке расширение сообщает причину отказа.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M1 1L10 6L1 11" fill="none" stroke="#30495d" stroke-width="1.8"/></marker>
+    <style>
+      text {font-family:'DejaVu Sans',sans-serif; fill:#152f43; text-anchor:middle; font-size:21px;}
+      .id {font-weight:bold; font-size:18px; fill:#116e71}
+      .rel {font-size:18px; font-style:italic; fill:#354f64}
+      .link {stroke:#30495d; fill:none; stroke-width:2; stroke-dasharray:8 6; marker-end:url(#arrow)}
+    </style>
+  </defs>
+  <rect x="0" y="0" width="1150" height="476" fill="white"/>
+  <rect x="163" y="10" width="974" height="454" rx="3" fill="#fcfefe" stroke="#30495d" stroke-width="2.2"/>
+  <text x="650" y="47" style="font-size:23px;font-weight:bold">C1. Консольный эмулятор температуры</text>
+  <g stroke="#152f43" stroke-width="3.8" stroke-linecap="round" fill="none">
+    <circle cx="80" cy="169" r="20"/>
+    <path d="M80 190V260M41 212H119M80 260L45 309M80 260L115 309"/>
+    <path d="M119 212L213 226" stroke-width="2.3"/>
+  </g>
+  <text x="80" y="346" style="font-weight:bold">Оператор</text>
+  <g stroke="#147577" stroke-width="2.1" fill="#f2fafa">
+    <ellipse cx="339" cy="245" rx="132" ry="71" fill="#def2f0"/>
+    <ellipse cx="705" cy="147" rx="131" ry="70"/>
+    <ellipse cx="705" cy="370" rx="131" ry="70"/>
+  </g>
+  <ellipse cx="996" cy="322" rx="122" ry="76" stroke="#a55924" stroke-width="2.1" fill="#fff5eb"/>
+  <text x="339" y="217" class="id">UC-01</text>
+  <text x="339" y="249">Обработать</text><text x="339" y="276">пакет</text>
+  <text x="705" y="119" class="id">UC-02</text>
+  <text x="705" y="151">Обработать</text><text x="705" y="178">строку</text>
+  <text x="705" y="342" class="id">UC-03</text>
+  <text x="705" y="375">Показать число</text><text x="705" y="402">строк</text>
+  <text x="996" y="294" class="id" style="fill:#9d4c17">UC-04</text>
+  <text x="996" y="325">Сообщить</text><text x="996" y="352">причину отказа</text>
+  <path class="link" d="M450 207L586 176"/>
+  <path class="link" d="M449 284L594 333"/>
+  <path class="link" d="M930 258L813 187"/>
+  <text x="500" y="166" class="rel">«include»</text>
+  <text x="497" y="346" class="rel">«include»</text>
+  <text x="964" y="170" class="rel">«extend»</text>
+  <text x="964" y="198" class="rel">[ошибка записи]</text>
+</svg>

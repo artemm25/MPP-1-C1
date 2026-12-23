@@ -1,0 +1,24 @@
+Проверка матрицы C1, версия 0.2. 20.12.2026.
+Сопоставление ожиданий из trace.md с отдельным проходом по R-01–R-08.
+Это проверка модели, а не запуск каркаса C++.
+
+T01  OK 24, LINES=1  — совпадает
+T02  OK 85, LINES=1  — совпадает
+T03  ERR RANGE, LINES=1  — совпадает
+T04  OK -40, LINES=1  — совпадает
+T05  ERR RANGE, LINES=1  — совпадает
+T06  ERR EMPTY, LINES=1  — совпадает
+T07  LINES=0  — совпадает
+T08  ERR FORMAT, LINES=1  — совпадает
+T09  ERR FORMAT, LINES=1  — совпадает
+T10  ERR FORMAT, LINES=1  — совпадает
+T11  ERR COMMAND, LINES=1  — совпадает
+T12  ERR NUMBER, LINES=1  — совпадает
+T13  ERR NUMBER, LINES=1  — совпадает
+T14  ERR COMMAND, LINES=1  — совпадает
+T15  ERR RANGE, OK 24, LINES=2  — совпадает
+T16  OK 0, LINES=1  — совпадает
+T17  OK 85, LINES=1  — совпадает
+T18  ERR FORMAT, LINES=1  — совпадает
+
+Итого 18 из 18 совпадений. Все 8 функциональных правил покрыты.
