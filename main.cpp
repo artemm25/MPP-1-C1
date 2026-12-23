@@ -10,7 +10,7 @@ int main() {
         if (!line.empty() && line.back() == '\r') {
             line.pop_back();
         }
-        std::cout << "RAW " << line << '\n';
+        std::cout << "INPUT " << line << '\n';
         ++count;
     }
 
