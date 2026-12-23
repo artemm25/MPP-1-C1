@@ -1,0 +1,9 @@
+* text=auto
+*.cpp text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.cmake text eol=lf
+*.svg text eol=lf
+*.png binary
+*.log text eol=lf
+tests/*.expected text eol=lf
