@@ -1,0 +1,12 @@
+g++ (Debian 14.2.0-19) 14.2.0
+Command: g++ -std=c++17 -Wall -Wextra -pedantic docs/classes/risk_experiment.cpp -o risk_experiment
+Exit: 0
+label | expected | A (trim) | B (strict)
+empty | EMPTY | EMPTY | EMPTY
+spaces | FORMAT | EMPTY | FORMAT
+missing | FORMAT | FORMAT | FORMAT
+space value | NUMBER | FORMAT | NUMBER
+leading space | NUMBER | OK 85 | NUMBER
+boundary | OK 85 | OK 85 | OK 85
+above | RANGE | RANGE | RANGE
+MISMATCHES A=3 B=0
