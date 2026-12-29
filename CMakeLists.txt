@@ -14,7 +14,7 @@ if(BUILD_TESTING)
         add_test(NAME ${sample} COMMAND "${CMAKE_COMMAND}"
             "-DPROGRAM=$<TARGET_FILE:workshop>"
             "-DSAMPLE=${sample}"
-            "-DPREFIX=RAW"
+            "-DPREFIX=INPUT"
             -P "${CMAKE_CURRENT_SOURCE_DIR}/tests/check.cmake")
     endforeach()
 endif()
