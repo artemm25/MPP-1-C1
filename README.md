@@ -15,5 +15,5 @@ cmake --build build
 - [ЛР №2. Требования](docs/lab02_report.md)
 - [ЛР №3. Сборка и проверка](https://github.com/artemm25/MPP-1-C1/blob/feature/input-prefix/docs/lab03_report.md)
 - [ЛР №4. ](docs/lab04_report.md)
-- [ЛР №5. Требования](docs/lab05_report.md)
-- [ЛР №6. Требования](docs/lab06_report.md)
+- [ЛР №5. Анализ процесса](docs/lab05_report.md)
+- [ЛР №6. Техническое задание](docs/lab06_report.md)
