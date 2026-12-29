@@ -1,0 +1,126 @@
+$ cmake -S . -B build
+-- The CXX compiler identification is GNU 14.2.0
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- Configuring done (0.6s)
+-- Generating done (0.0s)
+-- Build files have been written to: /tmp/tmpccxnlsbg/snapshot/build
+Exit: 0
+
+$ cmake --build build
+[ 50%] Building CXX object CMakeFiles/workshop.dir/main.cpp.o
+[100%] Linking CXX executable workshop
+[100%] Built target workshop
+Exit: 0
+
+$ ctest --test-dir build --output-on-failure
+Internal ctest changing into directory: /tmp/tmpccxnlsbg/snapshot/build
+Test project /tmp/tmpccxnlsbg/snapshot/build
+    Start 1: five
+1/5 Test #1: five .............................***Failed    0.04 sec
+CMake Warning (dev) at /tmp/tmpccxnlsbg/snapshot/tests/check.cmake:8 (string):
+  Policy CMP0053 is not set: Simplify variable reference and escape sequence
+  evaluation.  Run "cmake --help-policy CMP0053" for policy details.  Use the
+  cmake_policy command to set the policy and suppress this warning.
+
+  For input:
+
+    '@PREFIX@'
+
+  the old evaluation rules produce:
+
+    'RAW'
+
+  but the new evaluation rules produce:
+
+    '@PREFIX@'
+
+  Using the old result for compatibility since the policy is not set.
+This warning is for project developers.  Use -Wno-dev to suppress it.
+
+CMake Error at /tmp/tmpccxnlsbg/snapshot/tests/check.cmake:36 (message):
+  Exit 0
+
+
+
+  Expected:
+
+  @PREFIX@ TEMP;24
+
+  @PREFIX@ TEMP;85
+
+  @PREFIX@ TEMP;86
+
+  @PREFIX@ TEMP;-40
+
+  @PREFIX@ TEMP;abc
+
+  LINES=5
+
+  Actual:
+
+  RAW TEMP;24
+
+  RAW TEMP;85
+
+  RAW TEMP;86
+
+  RAW TEMP;-40
+
+  RAW TEMP;abc
+
+  LINES=5
+
+
+
+
+    Start 2: empty
+2/5 Test #2: empty ............................   Passed    0.03 sec
+    Start 3: blank
+3/5 Test #3: blank ............................   Passed    0.03 sec
+    Start 4: no_final_lf
+4/5 Test #4: no_final_lf ......................   Passed    0.03 sec
+    Start 5: crlf
+5/5 Test #5: crlf .............................   Passed    0.03 sec
+
+80% tests passed, 1 tests failed out of 5
+
+Total Test time (real) =   0.17 sec
+
+The following tests FAILED:
+	  1 - five (Failed)
+Errors while running CTest
+Exit: 8
+
+$ # Local experiment: add cmake_policy(SET CMP0053 NEW) at top of tests/check.cmake
+$ ctest --test-dir build --output-on-failure
+Internal ctest changing into directory: /tmp/tmpccxnlsbg/snapshot/build
+Test project /tmp/tmpccxnlsbg/snapshot/build
+    Start 1: five
+1/5 Test #1: five .............................   Passed    0.03 sec
+    Start 2: empty
+2/5 Test #2: empty ............................   Passed    0.03 sec
+    Start 3: blank
+3/5 Test #3: blank ............................   Passed    0.03 sec
+    Start 4: no_final_lf
+4/5 Test #4: no_final_lf ......................   Passed    0.03 sec
+    Start 5: crlf
+5/5 Test #5: crlf .............................   Passed    0.04 sec
+
+100% tests passed, 0 tests failed out of 5
+
+Total Test time (real) =   0.17 sec
+Exit: 0
+
+$ printf "TEMP;85\n" | ./build/workshop
+RAW TEMP;85
+LINES=1
+Exit: 0
+
+$ printf "TEMP;86\n" | ./build/workshop
+RAW TEMP;86
+LINES=1
+Exit: 0
